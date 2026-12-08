@@ -1,7 +1,7 @@
 (function(){
  'use strict';
  var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
- var PHONE='910000000000'; // TODO: your WhatsApp number with country code, no + or spaces
+ var PHONE='919136557743'; // TODO: your WhatsApp number with country code, no + or spaces
 
  // WhatsApp links
  ['wa1','wa2'].forEach(function(id){var a=document.getElementById(id);if(a)a.href=a.href.replace('910000000000',PHONE)});
